@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.py[codz]
@@ -221,3 +222,21 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+=======
+# Secrets et données locales
+.env
+contacts.csv
+videos_traitees.txt
+market.log
+
+# Environnements virtuels
+venv/
+vens/
+.venv/
+
+# Python
+__pycache__/
+*.py[cod]
+market.service
+market.timer
+>>>>>>> bb99751 (1st commit)
