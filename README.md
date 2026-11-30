@@ -1,5 +1,4 @@
 # market
-<<<<<<< HEAD
 Un petit outil de veille : il va chercher de l'information macro, géopolitiqueet financière, la fait analyser par un modèle via Groq, et en sort un condensé prêt à envoyer.
 =======
 
@@ -96,4 +95,3 @@ des autres ne circulent pas.
 `--dry-run` est le bon réflexe après avoir touché à un prompt : ça consomme un
 appel à l'agent, mais aucun mail ne part et le fichier de suivi n'est pas
 modifié.
->>>>>>> f1743bd (1st commit)
