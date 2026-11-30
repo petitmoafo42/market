@@ -1,0 +1,9 @@
+groq>=0.11.0
+feedparser>=6.0.0
+python-dotenv>=1.0.0
+
+# Source youtube
+yt-dlp>=2024.10.0
+
+# Source marches (optionnelle : la source est inerte sans TICKERS)
+yfinance>=0.2.40
